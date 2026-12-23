@@ -17,7 +17,7 @@
 
 <br />
 
-> **Building across the stack—with an emphasis on systems that stay clean after deployment.**  
+> **Building across the stack with an emphasis on systems that stay clean after deployment.**  
 > Final-year Software Engineering undergraduate focused on typed full-stack architectures, dependable REST APIs, relational & caching data layers, and containerized CI/CD workflows.
 
 <br />
