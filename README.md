@@ -1,61 +1,105 @@
+<!-- Hero Banner -->
 <p align="center">
-  <img src="https://i.pinimg.com/1200x/d7/a0/e0/d7a0e07686e15945172b31787f08ce77.jpg" alt="MasterHead" width="100%"  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/banner-light.svg" />
+    <img src="./assets/banner-dark.svg" alt="Sharaf Ahmed — Software Engineering • Full-Stack & AI" width="100%" />
+  </picture>
 </p>
 
-<h1 align="center">Hi 👋, I'm Sharaf Ahmed</h1>
-<h3 align="center">Software Engineering Student | Full-Stack Development Enthusiast</h3>
-<img align="right" alt="Coding" width="400" src="https://i.pinimg.com/originals/f9/b8/8d/f9b88deeae101d6a8572063bb63c286e.gif">
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sharaf-ahmed-dev&label=Profile%20views&color=0e75b6&style=flat" alt="sharaf-ahmed-dev" /> </p>
-
-<p>
-  <img src="https://github.com/Sharaf-Ahmed-Dev/Sharaf-Ahmed-Dev/blob/main/images/bio.png" width="400" height="250" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Colombo,_Sri_Lanka-0D1117?style=flat-square&logo=googlemaps&logoColor=60A5FA" alt="Colombo, Sri Lanka" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/BSc_(Hons)_Software_Engineering-0D1117?style=flat-square&color=1E293B" alt="Final Year Degree" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Open_to_Internships-0D1117?style=flat-square&color=2563EB" alt="Open to Internships" />
 </p>
 
-<h3 align="left">Languages & Frameworks I’ve Used:</h3>
+<br />
 
+> **Building across the stack—with an emphasis on systems that stay clean after deployment.**  
+> Final-year Software Engineering undergraduate focused on typed full-stack architectures, dependable REST APIs, relational & caching data layers, and containerized CI/CD workflows.
+
+<br />
+
+### Education
+
+**BSc (Hons) Computer Science (Software Engineering)** &nbsp;`Expected 2027`  
+University of Wolverhampton, UK &nbsp;&middot;&nbsp; *Delivered at CINEC Campus, Sri Lanka*
+
+<br />
+
+### Technical Stack
+
+<sub><b>LANGUAGES</b></sub>
 <p align="left">
-  <a href="https://www.java.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45"/></a>
-  <a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45"/></a>
-  <a href="https://reactjs.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45"/></a>
-  <a href="https://nodejs.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="45"/></a>
-  <a href="https://expressjs.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="45"/></a>
-  <a href="https://www.mongodb.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="45"/></a>
-  <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="45"/></a>
-  <a href="https://www.w3.org/html/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="45"/></a>
-  <a href="https://www.w3schools.com/css/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="45"/></a>
-  <a href="https://tailwindcss.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="45"/></a>
-  <a href="https://pandas.pydata.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="45"/></a>
-  <a href="https://scikit-learn.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="45"/></a>
-  <a href="https://matplotlib.org/"><img src="https://img.icons8.com/color/48/matplotlib.png" width="45"/></a>
-  <a href="https://numpy.org/"><img src="https://img.icons8.com/color/48/numpy.png" width="45"/></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/languages-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/languages-light.svg" />
+    <img src="./images/languages-dark.svg" alt="Programming Languages" height="104" />
+  </picture>
 </p>
 
-
-<h3 align="left">Tools & Technologies:</h3>
-
+<sub><b>FRONTEND &amp; BACKEND</b></sub>
 <p align="left">
-  <a href="https://git-scm.com/"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="45"/></a>
-  <a href="https://code.visualstudio.com/"><img src="https://img.icons8.com/color/48/visual-studio-code-2019.png" width="45"/></a>
-  <a href="https://www.postman.com/"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="45"/></a>
-  <a href="https://powerbi.microsoft.com/"><img src="https://img.icons8.com/color/48/power-bi-2021.png" width="45"/></a>
-  <a href="https://www.eclipse.org/"><img src="https://img.icons8.com/officel/80/java-eclipse.png" width="45"/></a>
-  <a href="https://colab.research.google.com/"><img src="https://img.icons8.com/color/48/google-colab.png" width="45"/></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/web-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/web-light.svg" />
+    <img src="./images/web-dark.svg" alt="Frontend and Backend" height="104" />
+  </picture>
 </p>
 
-<h3 align="center">Connect with me</h3>
+<sub><b>DATABASES &amp; CACHING</b></sub>
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/data-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/data-light.svg" />
+    <img src="./images/data-dark.svg" alt="Databases and Caching" height="104" />
+  </picture>
+</p>
+
+<sub><b>TESTING &amp; DEVOPS</b></sub>
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/devops-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/devops-light.svg" />
+    <img src="./images/devops-dark.svg" alt="Testing and DevOps" height="104" />
+  </picture>
+</p>
+
+<sub><b>TOOLS &amp; VERSION CONTROL</b></sub>
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/tools-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./images/tools-light.svg" />
+    <img src="./images/tools-dark.svg" alt="Tools and Version Control" height="104" />
+  </picture>
+</p>
+
+<br />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/Sharaf-Ahmed-Dev" target="_blank">
-    <img src="https://img.icons8.com/3d-fluency/94/linkedin--v2.png" alt="linkedin--v2" height="50" width="50"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linkedin&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linkedin&theme=light" />
+      <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" width="42" height="42" />
+    </picture>
   </a>
-
-  <a href="https://github.com/Sharaf-Ahmed-Dev" target="_blank">
-    <img src="https://img.icons8.com/3d-fluency/50/github-logo.png" alt="github-logo" width="50" height="50"/>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Sharaf-Ahmed-Dev?tab=repositories" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=github&theme=light" />
+      <img src="https://skillicons.dev/icons?i=github&theme=dark" alt="Repositories" width="42" height="42" />
+    </picture>
   </a>
 </p>
 
+---
 
+---
 
-
+<p align="center">
+  <sub>Colombo &amp; Remote &nbsp;&middot;&nbsp; Open to Software Engineering internships &nbsp;&middot;&nbsp; <a href="https://www.linkedin.com/in/Sharaf-Ahmed-Dev"><b>LinkedIn ↗</b></a></sub>
+</p>
